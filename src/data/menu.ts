@@ -15,51 +15,98 @@ export type MenuCategory = {
 
 export const menuData: MenuCategory[] = [
   {
-    id: "vorspeisen",
-    name: "Vorspeisen",
-    nameEn: "Starters",
-    icon: "🥣",
+    id: "fruhstuck",
+    name: "Frühstück",
+    nameEn: "Breakfast",
+    icon: "🍳",
     items: [
       {
-        name: "Ezme",
-        description:
-          "Würzige türkische Paste aus fein gehackten Tomaten, Paprika und Kräutern.",
-        price: 5.9,
-        allergens: ["O"],
-      },
-      {
-        name: "Humus",
-        description:
-          "Cremiges Kichererbsenpüree mit Tahini, Zitronensaft und Olivenöl.",
-        price: 5.9,
-        allergens: ["N"],
-      },
-      {
-        name: "Cacik",
-        description:
-          "Erfrischender Joghurt-Dip mit Gurke, Knoblauch und Minze.",
-        price: 4.9,
-        allergens: ["G"],
-      },
-      {
-        name: "Mercimek Corbasi",
-        description: "Traditionelle rote Linsensuppe mit Gewürzen und Zitrone.",
-        price: 5.5,
-        allergens: ["L"],
-      },
-      {
-        name: "Sigara Börek",
-        description:
-          "Knusprige Filoteig-Röllchen gefüllt mit Schafskäse und Petersilie.",
-        price: 6.9,
+        name: "Açık Büfe Kahvaltı",
+        description: "Offenes Frühstücksbuffet.",
+        price: 14.9,
         allergens: ["A", "C", "G"],
       },
       {
-        name: "Babaganoush",
-        description:
-          "Rauchiges Auberginenpüree mit Tahini, Knoblauch und Olivenöl.",
-        price: 5.9,
-        allergens: ["N"],
+        name: "Açık Büfe Kahvaltı 12 Yaş Altı",
+        description: "Offenes Frühstücksbuffet für Kinder unter 12 Jahren.",
+        price: 9.9,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Menemen",
+        description: "Türkische Eierpfanne.",
+        price: 7.5,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Kıymalı Börek",
+        description: "Mit Hackfleisch.",
+        price: 4.2,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Peynirli Börek",
+        description: "Mit Schafskäse.",
+        price: 4.2,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Ispanaklı Börek",
+        description: "Mit Spinat.",
+        price: 4.2,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Patatesli Börek",
+        description: "Mit Kartoffel.",
+        price: 3.8,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Simit",
+        description: "Mit Sesam.",
+        price: 1.7,
+        allergens: ["A", "C", "G", "N"],
+      },
+      {
+        name: "Karışık Tost",
+        description: "",
+        price: 4.5,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Açma",
+        description: "",
+        price: 1.8,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Sucuklu Yumurta",
+        description: "",
+        price: 6.9,
+      },
+    ],
+  },
+  {
+    id: "suppen",
+    name: "Suppen",
+    nameEn: "Soups",
+    icon: "🍲",
+    items: [
+      {
+        name: 'Mercimek Çorbası / "Linsensuppe"',
+        description: "",
+        price: 6.0,
+      },
+      {
+        name: 'Kelle Paça Çorbası / "Lammkopesuppe"',
+        description: "",
+        price: 6.5,
+      },
+      {
+        name: 'İşkembe Çorbası / "Pansensuppe"',
+        description: "",
+        price: 7.0,
       },
     ],
   },
@@ -70,58 +117,34 @@ export const menuData: MenuCategory[] = [
     icon: "🥙",
     items: [
       {
-        name: "Iskender Kebab",
-        description:
-          "Dünne Döner-Scheiben auf Fladenbrot mit Tomatensauce, Joghurt und zerlassener Butter.",
-        price: 14.9,
-        allergens: ["A", "G"],
-      },
-      {
-        name: "Adana Kebab",
-        description:
-          "Würziger Hackfleisch-Kebab vom Grill, serviert mit Reis und gegrilltem Gemüse.",
-        price: 13.9,
-      },
-      {
-        name: "Döner Kebab",
-        description:
-          "Klassischer Döner im Fladenbrot mit frischem Salat und Joghurtsauce.",
-        price: 7.5,
-        allergens: ["A", "G"],
-      },
-      {
-        name: "Döner Teller",
-        description:
-          "Döner-Fleisch serviert mit Reis, Salat und Joghurtsauce.",
-        price: 11.9,
-        allergens: ["G"],
-      },
-      {
-        name: "Lahmacun",
-        description:
-          "Dünne türkische Pizza mit Hackfleisch, Gemüse und Kräutern.",
-        price: 4.5,
-        allergens: ["A"],
-      },
-      {
-        name: "Dürüm",
-        description:
-          "Döner-Fleisch im gerollten Lavash-Brot mit Salat und Sauce.",
+        name: 'Döner "Rindfleisch"',
+        description: "Mit Sauce und Salat.",
         price: 7.9,
-        allergens: ["A", "G"],
+        allergens: ["A", "C", "F", "G", "L", "M", "N"],
       },
       {
-        name: "Chicken Kebab",
-        description:
-          "Zartes Hähnchenfleisch vom Grill mit Reis und gegrilltem Gemüse.",
-        price: 12.9,
+        name: 'Dürüm "Rindfleisch"',
+        description: "Mit Sauce und Salat.",
+        price: 8.5,
+        allergens: ["A", "C", "F", "G", "L", "M", "N"],
       },
       {
-        name: "Mixed Grill",
-        description:
-          "Auswahl verschiedener Grillspezialitäten: Adana, Hähnchen und Lammkoteletts mit Beilagen.",
-        price: 16.9,
-        allergens: ["G"],
+        name: 'Dönerbox "groß"',
+        description: "Rindfleisch mit Salat, Reis oder Pommes.",
+        price: 9.2,
+        allergens: ["A", "C", "F", "G", "L", "M", "N"],
+      },
+      {
+        name: "Vegetarisches Sandwich",
+        description: "Salat, Schafskäse und Sauce.",
+        price: 5.5,
+        allergens: ["A", "C", "G", "M", "N"],
+      },
+      {
+        name: "Vegetarisches Dürüm",
+        description: "Salat, Schafskäse und Sauce.",
+        price: 6.5,
+        allergens: ["A", "C", "G", "M", "N"],
       },
     ],
   },
@@ -132,38 +155,182 @@ export const menuData: MenuCategory[] = [
     icon: "🫓",
     items: [
       {
-        name: "Sucuk Pizza",
-        description:
-          "Tomatensauce, Mozzarella und türkische Knoblauchwurst (Sucuk).",
-        price: 11.9,
-        allergens: ["A", "G"],
-      },
-      {
-        name: "Margherita",
+        name: "Margharita",
         description: "Tomatensauce, Mozzarella und frisches Basilikum.",
         price: 9.9,
         allergens: ["A", "G"],
       },
       {
-        name: "Karisik Tost",
-        description:
-          "Türkischer Toast mit Käse, Sucuk, Tomaten und Paprika.",
-        price: 6.9,
+        name: "Funghi",
+        description: "Tomatensauce, Käse, Champignon, Oregano.",
+        price: 11.9,
         allergens: ["A", "G"],
       },
       {
-        name: "Pide mit Käse",
-        description:
-          "Türkisches Fladenbrot in Schiffchenform mit Mozzarella und Feta.",
-        price: 9.9,
+        name: "Cardinale",
+        description: "Tomatensauce, Käse, Putenschinken, Champignon, Oregano.",
+        price: 11.9,
         allergens: ["A", "G"],
       },
       {
-        name: "Pide mit Hackfleisch",
+        name: "Prosciutto",
+        description: "Tomatensauce, Käse, Putenschinken, Oregano.",
+        price: 12.0,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Salami",
+        description: "Tomatensauce, Käse, Salami, Oregano.",
+        price: 12.0,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Jasmin",
+        description: "Tomatensauce, Käse, Salami, Mais, Oregano.",
+        price: 12.0,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Mafiosi",
         description:
-          "Türkisches Fladenbrot mit gewürztem Hackfleisch, Tomaten und Paprika.",
-        price: 10.9,
-        allergens: ["A"],
+          "Tomatensauce, Käse, Putenschinken, Salami, Zwiebel, Oregano.",
+        price: 12.0,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Quattro",
+        description:
+          "Tomatensauce, Käse, Putenschinken, Salami, Pfefferoni, Oregano.",
+        price: 12.0,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Al Tonno",
+        description: "Tomatensauce, Käse, Thunfisch, Zwiebel, Oregano.",
+        price: 12.0,
+        allergens: ["A", "D", "G"],
+      },
+      {
+        name: "Toscana",
+        description:
+          "Tomatensauce, Spiegelei, Käse, Salami, Zwiebel, Mais, Oregano.",
+        price: 12.0,
+        allergens: ["A", "C", "G"],
+      },
+      {
+        name: "Gemüse Pizza",
+        description:
+          "Tomatensauce, Käse, Tomaten, Zwiebel, Paprika, Mais, Champignon, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Diavolo",
+        description:
+          "Tomatensauce, Käse, Putenschinken, scharfe Pfefferoni, Knoblauch, Champignon, Mais, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Istanbul Pizza",
+        description:
+          "Tomatensauce, Käse, Pfefferoni, Zwiebel, Champignon, Mais, Kebapfleisch, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Kebap Pizza",
+        description: "Tomatensauce, Käse, Kebapfleisch, Mais, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Hauspizza",
+        description:
+          "Tomatensauce, Käse, Kebap, Sucuk, Oliven, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Peppone",
+        description:
+          "Tomatensauce, Käse, Putenschinken, Mais, Champignon.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Rustica",
+        description:
+          "Tomatensauce, Käse, Salami, Champignon, Zwiebel, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Sucuk Pizza",
+        description:
+          "Tomatensauce, Käse, Knoblauchwurst, Champignon, Mais, Oregano.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Wunschpizza",
+        description: "Pizza nach Wunsch.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Camillo",
+        description: "Tomatensauce, Käse + 3 Wunschzutaten.",
+        price: 12.5,
+        allergens: ["A", "G"],
+      },
+      {
+        name: "Kuşbaşı Pide",
+        description: "Lammfleisch, Salat, Tzaziki.",
+        price: 11.9,
+        allergens: ["A", "G", "O"],
+      },
+      {
+        name: "Kıymalı Pide",
+        description: "Faschiertes Fleisch, Salat, Tzaziki.",
+        price: 9.2,
+        allergens: ["A", "G", "O"],
+      },
+      {
+        name: "Peynirli Pide",
+        description: "Käse, Salat, Tzaziki, Butter.",
+        price: 8.5,
+        allergens: ["A", "G", "O"],
+      },
+      {
+        name: "Sucuklu Pide",
+        description: "Käse, Salat, Tzaziki, Knoblauchwurst.",
+        price: 8.9,
+        allergens: ["A", "C", "G", "O"],
+      },
+      {
+        name: "Lahmacun Groß",
+        description: "Großer Lahmacun.",
+        price: 8.5,
+        allergens: ["A", "G", "O"],
+      },
+      {
+        name: "Karışık Pide",
+        description:
+          "Faschiertes Fleisch, Lammfleisch, Mozzarella, Spiegelei, Salat, Tzaziki.",
+        price: 12.9,
+        allergens: ["A", "F", "G", "L", "M", "O"],
+      },
+      {
+        name: "Extra Eier",
+        description: "Zusatzoption für Pide.",
+        price: 1.0,
+        allergens: ["C"],
+      },
+      {
+        name: "Extra Zutaten",
+        description: "Zusätzliche Zutat.",
+        price: 0.8,
       },
     ],
   },
@@ -174,52 +341,146 @@ export const menuData: MenuCategory[] = [
     icon: "🥗",
     items: [
       {
-        name: "Hirtensalat / Coban Salat",
-        description:
-          "Frischer türkischer Salat mit Tomaten, Gurken, Paprika, Zwiebeln und Petersilie.",
-        price: 7.9,
+        name: "Çoban Salatası / Hirtensalat",
+        description: "Klassischer türkischer Hirtensalat.",
+        price: 6.5,
       },
       {
-        name: "Fattoush",
-        description:
-          "Orientalischer Salat mit knusprigen Fladenbrot-Stücken, Gemüse und Sumach-Dressing.",
+        name: 'Karışık Salata / "Gemischter Salat"',
+        description: "Gemischter Salat.",
+        price: 5.9,
+      },
+      {
+        name: 'Ton Balıklı Salata / "Thunfischsalat"',
+        description: "Salat mit Thunfisch.",
         price: 8.9,
-        allergens: ["A"],
+        allergens: ["D"],
       },
       {
-        name: "Tabule",
-        description:
-          "Libanesischer Petersiliensalat mit Bulgur, Tomaten, Minze und Zitronendressing.",
+        name: "Bauernsalat",
+        description: "Bauernsalat.",
+        price: 6.5,
+      },
+      {
+        name: "Kebap Salat",
+        description: "Salat mit Kebap.",
         price: 7.9,
-        allergens: ["A"],
+      },
+      {
+        name: 'Cacık / "Tzaziki"',
+        description: "Joghurt-Dip mit Gurke und Knoblauch.",
+        price: 4.5,
+        allergens: ["G"],
+      },
+      {
+        name: "Ezme",
+        description: "Würzige türkische Paste.",
+        price: 4.5,
       },
     ],
   },
   {
-    id: "hauptgerichte",
-    name: "Hauptgerichte",
-    nameEn: "Main Courses",
+    id: "grill",
+    name: "Grill",
+    nameEn: "Grill",
     icon: "🍖",
     items: [
       {
+        name: 'Pirzola / "Lammkotelett"',
+        description: "Reis oder Pommes, Salat, Fladenbrot.",
+        price: 20.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: "Kuzu Şiş Kebap",
+        description: "Lammfleisch, Salat, Reis, Fladenbrot.",
+        price: 18.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: "Tavuk Şiş",
+        description: "Hühnerspieß, Reis oder Pommes, Fladenbrot.",
+        price: 16.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: 'Adana Kebap "scharf"',
+        description:
+          "Faschiertes (Lamm, Rind, Kalb), Reis, Salat, Fladenbrot.",
+        price: 17.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: "Gyros Teller",
+        description:
+          "Gegrilltes Hühnerfleisch, gefüllte Paprika, Zwiebel, Tomaten, Reis oder Pommes, Fladenbrot.",
+        price: 18.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: "Beyti Kebap",
+        description:
+          "Faschiertes (Lamm, Rind, Kalb mit Knoblauch, Zwiebel, Petersillie), Reis, Salat, Fladenbrot.",
+        price: 19.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
         name: "Köfte Teller",
+        description: "Faschiertes, Reis, Salat, Fladenbrot.",
+        price: 16.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: "Kavurma",
         description:
-          "Hausgemachte türkische Frikadellen vom Grill, serviert mit Reis und Salat.",
+          "Lammfleisch gebraten mit Tomaten, Zwiebel und Paprika, Reis, Salat, Fladenbrot.",
+        price: 19.9,
+        allergens: ["A", "G", "M", "O"],
+      },
+      {
+        name: 'Kebap Teller "Rindfleisch"',
+        description:
+          "Rindfleisch, Reis oder Pommes, Tzatziki, Salat, Fladenbrot.",
+        price: 16.9,
+        allergens: ["A", "F", "G", "L", "M", "N", "O"],
+      },
+      {
+        name: "İskender Kebap",
+        description:
+          "Rindfleisch, Joghurtsauce mit Knoblauch, Fladenbrot, Butter.",
+        price: 19.9,
+        allergens: ["A", "G", "L", "M", "N", "O"],
+      },
+      {
+        name: "İstanbul Karışık Teller",
+        description:
+          "Lammkotelett, Hühnerspieß, Lammspieß, Köfte, Salat, Fladenbrot, Pommes oder Reis.",
+        price: 22.9,
+        allergens: ["A", "L", "M", "O"],
+      },
+      {
+        name: "Chicken Nuggets",
+        description: "6 Stück mit Pommes und Ketchup.",
+        price: 7.9,
+        allergens: ["A", "C", "G", "M", "O"],
+      },
+      {
+        name: "Chicken Nuggets Box",
+        description: "5 Stück mit Pommes und Reis.",
+        price: 8.5,
+        allergens: ["A", "C", "G", "M", "O"],
+      },
+      {
+        name: "Hühnerschnitzel",
+        description: "Mit Salat, Pommes oder Reis.",
         price: 12.9,
+        allergens: ["A", "C", "G", "M", "O"],
       },
       {
-        name: "Beyti",
-        description:
-          "Gegrilltes Hackfleisch im Lavash-Brot, serviert mit Tomatensauce und Joghurt.",
-        price: 14.9,
-        allergens: ["A", "G"],
-      },
-      {
-        name: "Ali Nazik",
-        description:
-          "Gegrillte Lammstücke auf rauchigem Auberginenpüree mit Knoblauchjoghurt.",
-        price: 15.9,
-        allergens: ["G"],
+        name: "Pommes",
+        description: "Portion Pommes.",
+        price: 5.0,
+        allergens: ["O"],
       },
     ],
   },
@@ -230,31 +491,14 @@ export const menuData: MenuCategory[] = [
     icon: "🍵",
     items: [
       {
-        name: "Ayran",
-        description: "Erfrischendes türkisches Joghurtgetränk.",
-        price: 2.5,
-        allergens: ["G"],
+        name: "Cola Dose",
+        description: "330 ml.",
+        price: 2.8,
       },
       {
-        name: "Türkischer Tee",
-        description: "Traditioneller schwarzer Tee im Glas serviert.",
-        price: 2.0,
-      },
-      {
-        name: "Türkischer Kaffee",
-        description:
-          "Fein gemahlener Kaffee, traditionell in der Cezve zubereitet.",
-        price: 3.5,
-      },
-      {
-        name: "Cola",
+        name: "Fanta Dose",
         description: "",
-        price: 2.5,
-      },
-      {
-        name: "Wasser",
-        description: "",
-        price: 1.5,
+        price: 2.8,
       },
     ],
   },
@@ -265,40 +509,40 @@ export const menuData: MenuCategory[] = [
     icon: "🍯",
     items: [
       {
-        name: "Baklava",
-        description:
-          "Knuspriges Blätterteig-Gebäck mit Walnüssen und Zuckersirup.",
-        price: 5.5,
-        allergens: ["A", "H"],
+        name: 'Sütlaç / "Milchreis"',
+        description: "",
+        price: 3.5,
+        allergens: ["C", "G"],
+      },
+      {
+        name: "Kadayif",
+        description: "",
+        price: 4.5,
+        allergens: ["A", "G", "L", "O"],
+      },
+      {
+        name: "Baklava Antep Fıstıklı (3 Stk)",
+        description: "",
+        price: 4.9,
+        allergens: ["E"],
       },
       {
         name: "Künefe",
-        description:
-          "Warmes Kadayif-Gebäck mit geschmolzenem Käse und Zuckersirup, garniert mit Pistazien.",
+        description: "",
         price: 7.9,
-        allergens: ["A", "G", "H"],
+        allergens: ["A", "C", "G"],
       },
       {
-        name: "Sütlac / Reispudding",
-        description:
-          "Cremiger türkischer Reispudding, im Ofen karamellisiert.",
-        price: 5.0,
-        allergens: ["G"],
+        name: "Katmer",
+        description: "",
+        price: 7.9,
+        allergens: ["A", "C", "G"],
       },
-    ],
-  },
-  {
-    id: "combos",
-    name: "Combo Deals",
-    nameEn: "Combo Deals",
-    icon: "🥤",
-    items: [
       {
-        name: "Kebab Combo",
-        description:
-          "Döner Kebab oder Dürüm mit einer Coca-Cola (0,33l) zum Sparpreis.",
-        price: 10.8,
-        allergens: ["A", "G"],
+        name: "Dilim Pasta",
+        description: "Kuchenstück.",
+        price: 4.9,
+        allergens: ["A", "C", "G"],
       },
     ],
   },

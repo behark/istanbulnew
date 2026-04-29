@@ -37,16 +37,6 @@ export default function Menu() {
             Authentische türkische Gerichte, frisch zubereitet mit
             traditionellen Rezepten und den besten Zutaten.
           </p>
-          {/* QR code hint */}
-          <p className="text-sm text-gray-400 mt-3">
-            📱 Speisekarte als QR-Code?{" "}
-            <a
-              href="/speisekarte"
-              className="text-primary hover:text-primary-dark underline"
-            >
-              Hier klicken
-            </a>
-          </p>
         </div>
 
         {/* Category tabs */}
